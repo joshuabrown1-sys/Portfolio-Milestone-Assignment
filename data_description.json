@@ -1,0 +1,21 @@
+{
+    "dataset_name": "education_gdp_cleaned",
+    "description": "Dataset combining primary education enrollment and GDP per capita from 2001 to 2020 for the selected country.",
+    "columns": [
+        {
+            "column_name": "Year",
+            "data_type": "integer",
+            "meaning": "The calendar year of the observation ranging from 2001 to 2020."
+        },
+        {
+            "column_name": "Primary Enrollment",
+            "data_type": "numeric",
+            "meaning": "Number of students enrolled in primary education for the selected country in the given year."
+        },
+        {
+            "column_name": "GDP",
+            "data_type": "numeric",
+            "meaning": "GDP per capita in current US dollars for the selected country in the given year."
+        }
+    ]
+}
